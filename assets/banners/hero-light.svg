@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Hari Prasanth T</title>
+  <desc id="description">Cloud Engineering Intern at Zarthi. Cloud Infrastructure, Software Engineering, and AWS.</desc>
+  <defs>
+    <pattern id="grid" x="8" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#D0D7DE" stroke-opacity=".42"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#FFFFFF"/>
+    <path d="M840 0H1200V320H790L857 214V91Z" fill="#F0F6FC"/>
+    <path d="M892 0H1200V320H866L920 222V95Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#007EFF" stroke-width="2" opacity=".50">
+      <path d="M856 157H902L944 106H1002L1040 68H1168M944 106V211L1002 259H1120L1168 214M902 157L944 211H1047L1092 164H1168M1002 106V164H1092V109H1168"/>
+    </g>
+    <g fill="#FFFFFF" stroke="#007EFF" stroke-width="2">
+      <circle cx="944" cy="106" r="7"/><circle cx="944" cy="211" r="7"/>
+      <circle cx="1002" cy="259" r="7"/><circle cx="1092" cy="164" r="7"/>
+      <circle cx="1040" cy="68" r="7"/><circle cx="1168" cy="214" r="7"/>
+      <circle cx="1002" cy="106" r="7"/><circle cx="1168" cy="109" r="7"/>
+    </g>
+    <circle cx="902" cy="157" r="5" fill="#007EFF"/>
+    <path d="M71 83V248" stroke="#007EFF" stroke-width="6" stroke-linecap="round"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="111" y="139" fill="#24292F" font-size="72" font-weight="700" letter-spacing="1">HARI PRASANTH T</text>
+      <text x="113" y="198" fill="#005BB8" font-size="39" font-weight="700">Cloud Engineering Intern @ Zarthi</text>
+      <text x="113" y="244" fill="#465463" font-size="33">Cloud Infrastructure | Software Engineering | AWS</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#D0D7DE" stroke-width="2"/>
+</svg>
